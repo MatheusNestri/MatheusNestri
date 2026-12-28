@@ -52,7 +52,7 @@ Concluído em 2026
 <td width="440" valign="top">
 
 **Análise e Desenvolvimento de Sistemas**<br>
-ETEC Euro Albino de Souza Leite, Mogi Guaçu<br>
+ETEC Euro Albino de Souza, Mogi Guaçu<br>
 Concluído em 2022
 
 </td>
@@ -118,7 +118,7 @@ Completed in 2026
 <td width="440" valign="top">
 
 **Systems Analysis and Development**<br>
-ETEC Euro Albino de Souza Leite, Mogi Guaçu, Brazil<br>
+ETEC Euro Albino de Souza, Mogi Guaçu, Brazil<br>
 Completed in 2022
 
 </td>
