@@ -13,18 +13,20 @@ Estudo segurança defensiva e busco meu primeiro emprego na área, com foco em S
 <tr>
 <td width="440" valign="top">
 
-[**python-security**](https://github.com/MatheusNestri/python-security)<br>
-Exercícios de Python e um gerador de senhas que usa o módulo `secrets`.
+[**blue-team-labs**](https://github.com/MatheusNestri/blue-team-labs)<br>
+[Análise de tráfego com Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), com filtros por protocolo.
 
 </td>
 <td width="440" valign="top">
 
-**Próximo projeto**<br>
-Análise de tráfego com Wireshark, com filtros por protocolo.
+[**python-security**](https://github.com/MatheusNestri/python-security)<br>
+Exercícios de Python e um gerador de senhas que usa o módulo `secrets`.
 
 </td>
 </tr>
 </table>
+
+**Próximo projeto:** investigação de uma captura suspeita com Wireshark.
 
 ## Certificados
 
@@ -79,18 +81,20 @@ I study defensive security and I am looking for my first job in the field, with 
 <tr>
 <td width="440" valign="top">
 
-[**python-security**](https://github.com/MatheusNestri/python-security)<br>
-Python exercises and a password generator built on the `secrets` module.
+[**blue-team-labs**](https://github.com/MatheusNestri/blue-team-labs)<br>
+[Traffic analysis with Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), filtering by protocol.
 
 </td>
 <td width="440" valign="top">
 
-**Next project**<br>
-Traffic analysis with Wireshark, filtering by protocol.
+[**python-security**](https://github.com/MatheusNestri/python-security)<br>
+Python exercises and a password generator built on the `secrets` module.
 
 </td>
 </tr>
 </table>
+
+**Next project:** investigating a suspicious capture with Wireshark.
 
 ## Certificates
 
