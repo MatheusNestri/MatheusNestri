@@ -51,7 +51,7 @@ Concluído em 2026
 </td>
 <td width="440" valign="top">
 
-**Análise e Desenvolvimento de Sistemas**<br>
+**Técnico em Desenvolvimento de Sistemas**, integrado ao ensino médio<br>
 ETEC Euro Albino de Souza, Mogi Guaçu<br>
 Concluído em 2022
 
@@ -117,7 +117,7 @@ Completed in 2026
 </td>
 <td width="440" valign="top">
 
-**Systems Analysis and Development**<br>
+**Technical Course in Systems Development**, integrated with high school<br>
 ETEC Euro Albino de Souza, Mogi Guaçu, Brazil<br>
 Completed in 2022
 
