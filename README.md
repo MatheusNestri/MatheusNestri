@@ -13,14 +13,19 @@ Estudo segurança defensiva e busco meu primeiro emprego na área, com foco em S
 <tr>
 <td width="440" valign="top">
 
-[**blue-team-labs**](https://github.com/MatheusNestri/blue-team-labs)<br>
-[Análise de tráfego com Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), com filtros por protocolo.<br>
-[Investigação de incidente](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/02-investigacao-captura-suspeita): um Windows infectado por um infostealer.
+<a href="https://github.com/MatheusNestri/blue-team-labs"><img src="assets/blue-team-labs.svg" alt="blue-team-labs" height="28"></a>
+
+<a href="https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo"><img src="assets/analise-de-trafego.svg" alt="Análise de tráfego" height="28"></a><br>
+Filtros por protocolo no Wireshark.
+
+<a href="https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/02-investigacao-captura-suspeita"><img src="assets/investigacao-de-incidente.svg" alt="Investigação de incidente" height="28"></a><br>
+Um Windows infectado por um infostealer.
 
 </td>
 <td width="440" valign="top">
 
-[**python-security**](https://github.com/MatheusNestri/python-security)<br>
+<a href="https://github.com/MatheusNestri/python-security"><img src="assets/python-security.svg" alt="python-security" height="28"></a>
+
 Exercícios de Python e um gerador de senhas que usa o módulo `secrets`.
 
 </td>
@@ -82,14 +87,19 @@ I study defensive security and I am looking for my first job in the field, with 
 <tr>
 <td width="440" valign="top">
 
-[**blue-team-labs**](https://github.com/MatheusNestri/blue-team-labs)<br>
-[Traffic analysis with Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), filtering by protocol.<br>
-[Incident investigation](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/02-investigacao-captura-suspeita#english-version): a Windows machine infected by an infostealer.
+<a href="https://github.com/MatheusNestri/blue-team-labs"><img src="assets/blue-team-labs.svg" alt="blue-team-labs" height="28"></a>
+
+<a href="https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo#english-version"><img src="assets/traffic-analysis.svg" alt="Traffic analysis" height="28"></a><br>
+Filtering by protocol in Wireshark.
+
+<a href="https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/02-investigacao-captura-suspeita#english-version"><img src="assets/incident-investigation.svg" alt="Incident investigation" height="28"></a><br>
+A Windows machine infected by an infostealer.
 
 </td>
 <td width="440" valign="top">
 
-[**python-security**](https://github.com/MatheusNestri/python-security)<br>
+<a href="https://github.com/MatheusNestri/python-security"><img src="assets/python-security.svg" alt="python-security" height="28"></a>
+
 Python exercises and a password generator built on the `secrets` module.
 
 </td>
