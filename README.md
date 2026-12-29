@@ -14,7 +14,8 @@ Estudo segurança defensiva e busco meu primeiro emprego na área, com foco em S
 <td width="440" valign="top">
 
 [**blue-team-labs**](https://github.com/MatheusNestri/blue-team-labs)<br>
-[Análise de tráfego com Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), com filtros por protocolo.
+[Análise de tráfego com Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), com filtros por protocolo.<br>
+[Investigação de incidente](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/02-investigacao-captura-suspeita): um Windows infectado por um infostealer.
 
 </td>
 <td width="440" valign="top">
@@ -26,7 +27,7 @@ Exercícios de Python e um gerador de senhas que usa o módulo `secrets`.
 </tr>
 </table>
 
-**Próximo projeto:** investigação de uma captura suspeita com Wireshark.
+**Próximo projeto:** busca e painel de falhas de login no Splunk.
 
 ## Certificados
 
@@ -82,7 +83,8 @@ I study defensive security and I am looking for my first job in the field, with 
 <td width="440" valign="top">
 
 [**blue-team-labs**](https://github.com/MatheusNestri/blue-team-labs)<br>
-[Traffic analysis with Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), filtering by protocol.
+[Traffic analysis with Wireshark](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/01-filtros-por-protocolo), filtering by protocol.<br>
+[Incident investigation](https://github.com/MatheusNestri/blue-team-labs/tree/main/wireshark/02-investigacao-captura-suspeita#english-version): a Windows machine infected by an infostealer.
 
 </td>
 <td width="440" valign="top">
@@ -94,7 +96,7 @@ Python exercises and a password generator built on the `secrets` module.
 </tr>
 </table>
 
-**Next project:** investigating a suspicious capture with Wireshark.
+**Next project:** failed login search and dashboard in Splunk.
 
 ## Certificates
 
