@@ -1,5 +1,5 @@
 <p>
-<img src="assets/header.svg" alt="Matheus Nestri · Segurança da Informação · Blue Team" width="100%">
+<img src="assets/header.svg" alt="Matheus Nestri Oliveira · Segurança da Informação · Blue Team" width="100%">
 </p>
 
 Estudo segurança defensiva e busco meu primeiro emprego na área, com foco em SOC. Pratico em salas do TryHackMe e em CTFs, e estou me preparando para o eJPT.
